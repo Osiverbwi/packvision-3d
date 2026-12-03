@@ -1,6 +1,6 @@
 {
-  "name": "Remix PackVision 3D",
-  "description": "Dieline Generator \u0026 Live 3D Packaging Mockup Studio",
+  "name": "PackVision 3D",
+  "description": "Parametric 2D packaging dieline generator, vector/raster dieline importer, artwork studio, and live 3D folding mockup studio.",
   "requestFramePermissions": [],
   "majorCapabilities": [
     "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"

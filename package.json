@@ -1,5 +1,6 @@
 {
-  "name": "react-example",
+  "name": "packvision-3d",
+  "description": "Parametric 2D packaging dieline generator, vector/raster dieline importer, artwork studio, and real-time 3D folding mockup studio.",
   "private": true,
   "version": "0.0.0",
   "type": "module",
