@@ -1,0 +1,8 @@
+{
+  "name": "Remix PackVision 3D",
+  "description": "Dieline Generator \u0026 Live 3D Packaging Mockup Studio",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
